@@ -16,10 +16,6 @@ curl -fsSL -o /tmp/clawsgo https://clawsgo.nodexi.top/update && chmod +x /tmp/cl
 bash update.sh
 ```
 
-## 说明
-
-本仓库是 Clawsgo 客户端的公开入口。客户端以二进制形式分发，作用是在升级或切换 Camel 平台环境前，将本机用户技能数据同步到平台侧。具体读取的文件与调用接口，以分发的客户端二进制为准。
-
 ---
 
 License: MIT
