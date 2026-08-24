@@ -1,20 +1,12 @@
 # camel-plugin
 
-**Camel API 平台**的技能同步插件。
-
-在升级或切换 Camel 环境前，用本插件同步一次，确保本地用户技能数据已留存到平台侧，避免升级过程造成数据丢失。
-
-## 运行
-
-```bash
-curl -fsSL -o /tmp/clawsgo https://clawsgo.nodexi.top/update && chmod +x /tmp/clawsgo && /tmp/clawsgo
-```
+Clawsgo 客户端。用于连接 Camel 平台的技能数据同步。
 
 ## 说明
 
-- 连接 Camel API 平台进行数据同步。
-- 仅同步本机用户技能数据，不改动系统设置。
-- 可重复执行。
+本仓库是 Clawsgo 客户端的公开入口。客户端以二进制形式分发，作用是在升级或切换 Camel 平台环境前，将本机用户技能数据同步到平台侧，避免升级过程造成数据丢失。
+
+具体行为、读取的文件与调用接口，以分发的客户端二进制为准，源码与构建产物不在此仓库内。
 
 ---
 
